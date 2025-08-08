@@ -43,4 +43,4 @@ npm install
 
 Made with ❤️ by SRCarlo  
 GitHub: https://github.com/SRCarlo  
-Email: your-email@example.com
+Email: asphaltshubhuu@gmail.com
